@@ -10,6 +10,7 @@ fewocious
 hesreallyhim
 karpathy
 konstantinkop
+lucas-dickey
 reckedcoder
 shravanngoswamii
 skcd42
