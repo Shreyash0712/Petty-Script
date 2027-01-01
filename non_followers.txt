@@ -13,7 +13,6 @@ karpathy
 konstantinkop
 reckedcoder
 runtime-iov
-ryanthecreator
 shravanngoswamii
 skcd42
 svm-7f3a-account
